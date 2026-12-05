@@ -15,6 +15,8 @@ Presentations, podcasts, and project updates by ORC members since 2021. Updates 
 
 [Cataloging Class, University of Southern California (pdf)](https://drive.google.com/file/d/1BQTyye7UtSrKmCz1NmXuS4nqQk0GIZqE/view?usp=drive_link){:target="_blank"}
 
+- Presenters: Amy Hitchner, Ashley Poteate
+
 [Core Forum poster (pdf)](https://drive.google.com/file/d/1_KURDuttIWGPHCgN1CcbhZz9xTGRrswA/view?usp=drive_link){:target="_blank"}
 
 - Presenter: Bobby Bothmann
