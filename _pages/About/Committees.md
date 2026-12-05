@@ -10,10 +10,10 @@ sidebar:
 ## Rules Committee
 
 * Lloyd Chittenden
-* Sasha Frizzell
-* Amy Hitchner, _Chair, Jan.-Oct. 2024; co-chair, Nov. 2024-present_
+* Sasha Frizzell, _Chair, Jan. 2027-present_
+* Amy Hitchner, _Chair, Jan.-Oct. 2024, Aug. 2025-Dec. 2026; co-chair, Nov. 2024-July 2025_
 * Seth Huber
-* Ann Kardos, _Chair, Aug.-Dec. 2023; co-chair, Nov. 2024-July 2025
+* Ann Kardos, _Chair, Aug.-Dec. 2023; co-chair, Nov. 2024-July 2025_
 * Natalie Kazmin
 * Faye Leibowitz, _Chair, Jan. 2021-July 2023_
 * Mary Finn
