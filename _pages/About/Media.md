@@ -11,6 +11,10 @@ Presentations, podcasts, and project updates by ORC members since 2021. Updates 
 
 ## 2026
 
+[ORC 2026 update (video)](https://youtu.be/4cb5dtg12sM){:target="_blank"}
+
+[Cataloging Class, University of Southern California (pdf)](https://drive.google.com/file/d/1BQTyye7UtSrKmCz1NmXuS4nqQk0GIZqE/view?usp=drive_link){:target="_blank"}
+
 [Core Forum poster (pdf)](https://drive.google.com/file/d/1_KURDuttIWGPHCgN1CcbhZz9xTGRrswA/view?usp=drive_link){:target="_blank"}
 
 - Presenter: Bobby Bothmann
